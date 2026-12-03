@@ -1,0 +1,9 @@
+{
+  "name": "history-video-studio-tools",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Render History Video Studio films (by mufo.ai) to MP4",
+  "type": "module",
+  "scripts": { "render": "node render.mjs" },
+  "dependencies": { "puppeteer-core": "^23.0.0" }
+}
